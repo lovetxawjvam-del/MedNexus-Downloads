@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>下载 MedNexus</title>
+<style>:root{color-scheme:light dark;font:17px/1.65 system-ui}body{max-width:36rem;margin:8vh auto;padding:1rem}a{display:inline-block;background:#07665d;color:white;border-radius:1rem;padding:.8rem 1.2rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}</style>
+<h1>MedNexus</h1><p>Android 医学学习与题库工具 · 卜梦森</p><p>已有用户请先备份学习资料，直接覆盖安装，勿卸载。</p>
+<a id="apk" href="https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/latest">前往最新正式版</a>
+<pre id="info"></pre><script>
+fetch('./version.json',{cache:'no-store'}).then(r=>r.json()).then(m=>{
+if(!/^https:\/\/github\.com\/lovetxawjvam-del\/MedNexus-Downloads\/releases\/download\/mednexus-build-\d+\/MedNexus-\d+\.\d+\.\d+\.apk$/.test(m.apkUrl)||m.channel!=='stable')return;
+const a=document.querySelector('#apk');a.href=m.apkUrl;a.textContent='下载 '+m.versionName+' · '+(m.size/1048576).toFixed(1)+' MiB';
+document.querySelector('#info').textContent=m.changelog+'\nSHA-256\n'+m.sha256;
+}).catch(()=>{});</script></html>
