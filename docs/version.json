@@ -1,0 +1,68 @@
+{
+  "versionCode": 73,
+  "versionName": "0.3.35",
+  "publishedAt": "2026-12-20T23:27:31Z",
+  "changelog": "未提供更新说明",
+  "size": 167504233,
+  "sha256": "5717a9e58749007d8545ffad34be2efbb455e1def1f00c41a15b42ade3a3aa8a",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-73/MedNexus-0.3.35.apk",
+  "channel": "stable",
+  "minVersionCode": 1,
+  "forceUpdate": false,
+  "history": [
+    {
+      "versionCode": 73,
+      "versionName": "0.3.35",
+      "publishedAt": "2026-12-20T23:27:31Z",
+      "changelog": "未提供更新说明"
+    },
+    {
+      "versionCode": 70,
+      "versionName": "0.3.34",
+      "publishedAt": "2026-12-20T15:30:24Z",
+      "changelog": "未提供更新说明"
+    },
+    {
+      "versionCode": 68,
+      "versionName": "0.3.33",
+      "publishedAt": "2026-12-20T14:25:29Z",
+      "changelog": "未提供更新说明"
+    },
+    {
+      "versionCode": 67,
+      "versionName": "0.3.32",
+      "publishedAt": "2026-12-20T11:51:47Z",
+      "changelog": "未提供更新说明"
+    },
+    {
+      "versionCode": 65,
+      "versionName": "0.3.31",
+      "publishedAt": "2026-12-20T10:57:35Z",
+      "changelog": "未提供更新说明"
+    },
+    {
+      "versionCode": 64,
+      "versionName": "0.3.30",
+      "publishedAt": "2026-12-20T09:55:04Z",
+      "changelog": "未提供更新说明"
+    },
+    {
+      "versionCode": 62,
+      "versionName": "0.3.29",
+      "publishedAt": "2026-12-20T08:32:10Z",
+      "changelog": "未提供更新说明"
+    },
+    {
+      "versionCode": 60,
+      "versionName": "0.3.28",
+      "publishedAt": "2026-12-20T06:56:47Z",
+      "changelog": "未提供更新说明"
+    },
+    {
+      "versionCode": 59,
+      "versionName": "0.3.27",
+      "publishedAt": "2026-12-20T06:19:27Z",
+      "changelog": "未提供更新说明"
+    }
+  ]
+}
