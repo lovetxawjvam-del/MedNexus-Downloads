@@ -1,15 +1,21 @@
 {
-  "versionCode": 73,
-  "versionName": "0.3.35",
-  "publishedAt": "2026-12-20T23:27:31Z",
-  "changelog": "未提供更新说明",
-  "size": 167504233,
-  "sha256": "5717a9e58749007d8545ffad34be2efbb455e1def1f00c41a15b42ade3a3aa8a",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-73/MedNexus-0.3.35.apk",
+  "versionCode": 74,
+  "versionName": "0.3.36",
+  "publishedAt": "2026-12-21T12:40:16Z",
+  "changelog": "MedNexus 0.3.36\n\n- 检查更新改用静态版本文件，增加离线缓存、限流提示和历史版本说明。\n- 支持取消下载和断点续传，安装前核验文件、包名、版本和签名。\n- 沿用原学习数据库。请直接覆盖安装，勿卸载旧版。\n",
+  "size": 167537001,
+  "sha256": "cc6527b73926d5446837b5d528654eab900ae17a631116fda9ca2612ec0f3747",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-74/MedNexus-0.3.36.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 74,
+      "versionName": "0.3.36",
+      "publishedAt": "2026-12-21T12:40:16Z",
+      "changelog": "MedNexus 0.3.36\n\n- 检查更新改用静态版本文件，增加离线缓存、限流提示和历史版本说明。\n- 支持取消下载和断点续传，安装前核验文件、包名、版本和签名。\n- 沿用原学习数据库。请直接覆盖安装，勿卸载旧版。\n"
+    },
     {
       "versionCode": 73,
       "versionName": "0.3.35",
