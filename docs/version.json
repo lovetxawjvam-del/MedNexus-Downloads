@@ -1,15 +1,21 @@
 {
-  "versionCode": 79,
-  "versionName": "0.3.39",
-  "publishedAt": "2026-12-22T08:58:46Z",
-  "changelog": "MedNexus 0.3.39\n\n- 首页突出今日目标和四个学习操作。个人中心使用学习统计、徽章、记录三个入口，备份和存储独立可达。\n- 移除图钉，侧栏仅显示三项学习书签。搜索与侧栏分开，导入记录和对话回收站迁至 AI 助手的对话管理。\n- 修复侧栏打开时按系统返回键可能直接退出应用的问题。\n",
-  "size": 170502505,
-  "sha256": "70fbd9e5c0ce311db5227a964b5bd25af5b8b868c4762ae40e9d7f00a3b1f76d",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-79/MedNexus-0.3.39.apk",
+  "versionCode": 80,
+  "versionName": "0.3.41",
+  "publishedAt": "2026-12-22T14:27:58Z",
+  "changelog": "MedNexus 0.3.41\n\n- 在「工具 → 医学计算器」按科目浏览 11 个公式，支持搜索、实时计算和示例。计算结果仅供学习。\n- 在「学习 → 书籍精学」试用消化系统解剖样章。内置题目位于「中国执业医师考试 → 内科学」，可关联原文、示意图和知识点。\n- 题库目录隐藏已停用的考试分类，保留历史学习数据。升级无需卸载应用。\n",
+  "size": 171096515,
+  "sha256": "58269697afb6c285872925c51246d475bec1671ba86a932317995fa7169e1cf6",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-80/MedNexus-0.3.41.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 80,
+      "versionName": "0.3.41",
+      "publishedAt": "2026-12-22T14:27:58Z",
+      "changelog": "MedNexus 0.3.41\n\n- 在「工具 → 医学计算器」按科目浏览 11 个公式，支持搜索、实时计算和示例。计算结果仅供学习。\n- 在「学习 → 书籍精学」试用消化系统解剖样章。内置题目位于「中国执业医师考试 → 内科学」，可关联原文、示意图和知识点。\n- 题库目录隐藏已停用的考试分类，保留历史学习数据。升级无需卸载应用。\n"
+    },
     {
       "versionCode": 79,
       "versionName": "0.3.39",
@@ -62,12 +68,6 @@
       "versionCode": 68,
       "versionName": "0.3.33",
       "publishedAt": "2026-12-20T14:25:29Z",
-      "changelog": "未提供更新说明"
-    },
-    {
-      "versionCode": 67,
-      "versionName": "0.3.32",
-      "publishedAt": "2026-12-20T11:51:47Z",
       "changelog": "未提供更新说明"
     }
   ]
