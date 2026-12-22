@@ -1,15 +1,21 @@
 {
-  "versionCode": 77,
-  "versionName": "0.3.37",
-  "publishedAt": "2026-12-22T04:38:01Z",
-  "changelog": "MedNexus 0.3.37\n\n- 长按题库管理目录，支持多选、移动、复制、合并、隐藏和回收站。\n- 本地或 HTTPS 安装 ZIP、JSON 题库，预览安装位置并处理重复题目。\n- 练习支持内嵌音频与静态 SVG，附件保存在作答快照。\n- 关于页面提供下载二维码、版本说明与更新检查。\n- 升级至数据库 v12。请先做完整备份，再直接覆盖安装，勿卸载旧版。\n## 0.3.37+75 · 医学知识网络\n\n- 新增独立 SQLite v13 医学知识网络、稳定节点 ID、别名、医学关系、版本、来源、媒体、分类、内容关联、掌握度和学习事件。\n- 新增离线医学知识中心入口、搜索、局部图谱、覆盖率和关联内容跳转。\n- 新增知识扩展包导入、依赖检查、冲突记录和可恢复卸载，AI 提案默认待审核。\n- 修复 Windows Python 校验的 UTF-8 读取和 SQLite 索引占位符误报，补齐离线词典分片。\n",
-  "size": 170142057,
-  "sha256": "0d495e60265264f15e2f07de055abcb018c170eb3854fbf77642c0ce0e880905",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-77/MedNexus-0.3.37.apk",
+  "versionCode": 78,
+  "versionName": "0.3.38",
+  "publishedAt": "2026-12-22T07:31:36Z",
+  "changelog": "MedNexus 0.3.38\n\n- 首页、学习、AI 助手、工具、我的五个入口各自保留页面，切换时保留学习位置和对话草稿。\n- 从功能搜索查找题库、医学知识中心和其他工具。最近使用自动记录，点击图钉即可将常用功能添加到首页。\n- 在「我的」直接检查更新、查看版本日志或打开关于页面。关于页面可查看实际版本和 Build、最近十个版本的记录及分享二维码。\n- 平板宽屏采用侧边导航。保留原有数据和更新方式，请先备份再直接覆盖安装，无需卸载。\n",
+  "size": 170486121,
+  "sha256": "6fdb76391adae58e41f2a1792aa52b9b514727ebe2b9934b2790dd57a864f773",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-78/MedNexus-0.3.38.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 78,
+      "versionName": "0.3.38",
+      "publishedAt": "2026-12-22T07:31:36Z",
+      "changelog": "MedNexus 0.3.38\n\n- 首页、学习、AI 助手、工具、我的五个入口各自保留页面，切换时保留学习位置和对话草稿。\n- 从功能搜索查找题库、医学知识中心和其他工具。最近使用自动记录，点击图钉即可将常用功能添加到首页。\n- 在「我的」直接检查更新、查看版本日志或打开关于页面。关于页面可查看实际版本和 Build、最近十个版本的记录及分享二维码。\n- 平板宽屏采用侧边导航。保留原有数据和更新方式，请先备份再直接覆盖安装，无需卸载。\n"
+    },
     {
       "versionCode": 77,
       "versionName": "0.3.37",
@@ -62,12 +68,6 @@
       "versionCode": 65,
       "versionName": "0.3.31",
       "publishedAt": "2026-12-20T10:57:35Z",
-      "changelog": "未提供更新说明"
-    },
-    {
-      "versionCode": 64,
-      "versionName": "0.3.30",
-      "publishedAt": "2026-12-20T09:55:04Z",
       "changelog": "未提供更新说明"
     }
   ]
