@@ -1,15 +1,21 @@
 {
-  "versionCode": 75,
+  "versionCode": 76,
   "versionName": "0.3.37",
-  "publishedAt": "2026-12-21T15:32:42Z",
+  "publishedAt": "2026-12-22T03:05:04Z",
   "changelog": "MedNexus 0.3.37\n\n- 长按题库管理目录，支持多选、移动、复制、合并、隐藏和回收站。\n- 本地或 HTTPS 安装 ZIP、JSON 题库，预览安装位置并处理重复题目。\n- 练习支持内嵌音频与静态 SVG，附件保存在作答快照。\n- 关于页面提供下载二维码、版本说明与更新检查。\n- 升级至数据库 v12。请先做完整备份，再直接覆盖安装，勿卸载旧版。\n",
   "size": 170109289,
-  "sha256": "4c7c519c19823839f8509edc20d5f11ba985ea7560ffabe736eecd2fa95456e3",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-75/MedNexus-0.3.37.apk",
+  "sha256": "df8aae9347bbc23f3d2d6304e2d985d7c5129af316889f3eae90acf2ef591842",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-76/MedNexus-0.3.37.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 76,
+      "versionName": "0.3.37",
+      "publishedAt": "2026-12-22T03:05:04Z",
+      "changelog": "MedNexus 0.3.37\n\n- 长按题库管理目录，支持多选、移动、复制、合并、隐藏和回收站。\n- 本地或 HTTPS 安装 ZIP、JSON 题库，预览安装位置并处理重复题目。\n- 练习支持内嵌音频与静态 SVG，附件保存在作答快照。\n- 关于页面提供下载二维码、版本说明与更新检查。\n- 升级至数据库 v12。请先做完整备份，再直接覆盖安装，勿卸载旧版。\n"
+    },
     {
       "versionCode": 75,
       "versionName": "0.3.37",
@@ -62,12 +68,6 @@
       "versionCode": 62,
       "versionName": "0.3.29",
       "publishedAt": "2026-12-20T08:32:10Z",
-      "changelog": "未提供更新说明"
-    },
-    {
-      "versionCode": 60,
-      "versionName": "0.3.28",
-      "publishedAt": "2026-12-20T06:56:47Z",
       "changelog": "未提供更新说明"
     }
   ]
