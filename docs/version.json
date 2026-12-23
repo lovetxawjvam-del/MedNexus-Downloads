@@ -1,15 +1,21 @@
 {
-  "versionCode": 84,
-  "versionName": "0.3.45",
-  "publishedAt": "2026-12-23T10:47:29Z",
-  "changelog": "MedNexus 0.3.45\n\n- 一次请求最多生成 12 道题，支持四选一、五选一、判断和多选，可自定义考试场景。\n- 解析增加关键线索、推理过程、干扰项辨析和学习要点。\n- 新增阅读和分类支持交互式生成，草稿可编辑。\n- 简化题目导入和目录选择，管理员本地导入无需登录。\n- 修复免费生成服务的默认连接地址。\n",
-  "size": 93542851,
-  "sha256": "458ed6ec57925a8822d9bbf5badc0e6c125f8b9616978cc4e5c678dc70c42d79",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-84/MedNexus-0.3.45.apk",
+  "versionCode": 87,
+  "versionName": "0.3.46",
+  "publishedAt": "2026-12-23T14:40:46Z",
+  "changelog": "MedNexus 0.3.46\n\n- 做题时可关联对话、阅读和笔记，同一份资料可用于多道题。解除关联会保留原资料。\n- 可将助手回复全文或选段保存为阅读，原题解析保持不变。\n- 题库生成支持自定 1 至 1,000 道题，可调并发、查看进度、暂停和继续。生成 12 道只需一次请求。\n- 草稿自动保存，支持题干去重和批量审核。重启应用后可手动继续未完成的任务。\n",
+  "size": 93649347,
+  "sha256": "0d00017bb4e8f0a035cb9aac9bd5ef9adb326fa49ab461e3b1879ef0d5e43c16",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-87/MedNexus-0.3.46.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 87,
+      "versionName": "0.3.46",
+      "publishedAt": "2026-12-23T14:40:46Z",
+      "changelog": "MedNexus 0.3.46\n\n- 做题时可关联对话、阅读和笔记，同一份资料可用于多道题。解除关联会保留原资料。\n- 可将助手回复全文或选段保存为阅读，原题解析保持不变。\n- 题库生成支持自定 1 至 1,000 道题，可调并发、查看进度、暂停和继续。生成 12 道只需一次请求。\n- 草稿自动保存，支持题干去重和批量审核。重启应用后可手动继续未完成的任务。\n"
+    },
     {
       "versionCode": 84,
       "versionName": "0.3.45",
@@ -62,12 +68,6 @@
       "versionCode": 76,
       "versionName": "0.3.37",
       "publishedAt": "2026-12-22T03:05:04Z",
-      "changelog": "MedNexus 0.3.37\n\n- 长按题库管理目录，支持多选、移动、复制、合并、隐藏和回收站。\n- 本地或 HTTPS 安装 ZIP、JSON 题库，预览安装位置并处理重复题目。\n- 练习支持内嵌音频与静态 SVG，附件保存在作答快照。\n- 关于页面提供下载二维码、版本说明与更新检查。\n- 升级至数据库 v12。请先做完整备份，再直接覆盖安装，勿卸载旧版。\n"
-    },
-    {
-      "versionCode": 75,
-      "versionName": "0.3.37",
-      "publishedAt": "2026-12-21T15:32:42Z",
       "changelog": "MedNexus 0.3.37\n\n- 长按题库管理目录，支持多选、移动、复制、合并、隐藏和回收站。\n- 本地或 HTTPS 安装 ZIP、JSON 题库，预览安装位置并处理重复题目。\n- 练习支持内嵌音频与静态 SVG，附件保存在作答快照。\n- 关于页面提供下载二维码、版本说明与更新检查。\n- 升级至数据库 v12。请先做完整备份，再直接覆盖安装，勿卸载旧版。\n"
     }
   ]
