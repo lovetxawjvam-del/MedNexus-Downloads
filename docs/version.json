@@ -1,15 +1,21 @@
 {
-  "versionCode": 87,
-  "versionName": "0.3.46",
-  "publishedAt": "2026-12-23T14:40:46Z",
-  "changelog": "MedNexus 0.3.46\n\n- 做题时可关联对话、阅读和笔记，同一份资料可用于多道题。解除关联会保留原资料。\n- 可将助手回复全文或选段保存为阅读，原题解析保持不变。\n- 题库生成支持自定 1 至 1,000 道题，可调并发、查看进度、暂停和继续。生成 12 道只需一次请求。\n- 草稿自动保存，支持题干去重和批量审核。重启应用后可手动继续未完成的任务。\n",
-  "size": 93649347,
-  "sha256": "0d00017bb4e8f0a035cb9aac9bd5ef9adb326fa49ab461e3b1879ef0d5e43c16",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-87/MedNexus-0.3.46.apk",
+  "versionCode": 88,
+  "versionName": "0.3.47",
+  "publishedAt": "2026-12-23T16:39:50Z",
+  "changelog": "MedNexus 0.3.47\n\n医学计算器现有 100 项公式与 12 个工作站入口，支持本地 JSON 练习扩展包、公式检索、收藏、最近使用和会话趋势。支持拍照或粘贴检验结果后逐项确认，关联题库和可选的 AI 解读草稿。\n\n仅供学习。公式和识别结果须独立复核，未经临床验证，不作为诊断、处方或给药依据。\n",
+  "size": 93919683,
+  "sha256": "3e5b282c88526b03154cdff07ea4cd0e646856cb0bd4ec465a504ef9cfe05674",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-88/MedNexus-0.3.47.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 88,
+      "versionName": "0.3.47",
+      "publishedAt": "2026-12-23T16:39:50Z",
+      "changelog": "MedNexus 0.3.47\n\n医学计算器现有 100 项公式与 12 个工作站入口，支持本地 JSON 练习扩展包、公式检索、收藏、最近使用和会话趋势。支持拍照或粘贴检验结果后逐项确认，关联题库和可选的 AI 解读草稿。\n\n仅供学习。公式和识别结果须独立复核，未经临床验证，不作为诊断、处方或给药依据。\n"
+    },
     {
       "versionCode": 87,
       "versionName": "0.3.46",
@@ -63,12 +69,6 @@
       "versionName": "0.3.37",
       "publishedAt": "2026-12-22T04:38:01Z",
       "changelog": "MedNexus 0.3.37\n\n- 长按题库管理目录，支持多选、移动、复制、合并、隐藏和回收站。\n- 本地或 HTTPS 安装 ZIP、JSON 题库，预览安装位置并处理重复题目。\n- 练习支持内嵌音频与静态 SVG，附件保存在作答快照。\n- 关于页面提供下载二维码、版本说明与更新检查。\n- 升级至数据库 v12。请先做完整备份，再直接覆盖安装，勿卸载旧版。\n## 0.3.37+75 · 医学知识网络\n\n- 新增独立 SQLite v13 医学知识网络、稳定节点 ID、别名、医学关系、版本、来源、媒体、分类、内容关联、掌握度和学习事件。\n- 新增离线医学知识中心入口、搜索、局部图谱、覆盖率和关联内容跳转。\n- 新增知识扩展包导入、依赖检查、冲突记录和可恢复卸载，AI 提案默认待审核。\n- 修复 Windows Python 校验的 UTF-8 读取和 SQLite 索引占位符误报，补齐离线词典分片。\n"
-    },
-    {
-      "versionCode": 76,
-      "versionName": "0.3.37",
-      "publishedAt": "2026-12-22T03:05:04Z",
-      "changelog": "MedNexus 0.3.37\n\n- 长按题库管理目录，支持多选、移动、复制、合并、隐藏和回收站。\n- 本地或 HTTPS 安装 ZIP、JSON 题库，预览安装位置并处理重复题目。\n- 练习支持内嵌音频与静态 SVG，附件保存在作答快照。\n- 关于页面提供下载二维码、版本说明与更新检查。\n- 升级至数据库 v12。请先做完整备份，再直接覆盖安装，勿卸载旧版。\n"
     }
   ]
 }
