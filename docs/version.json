@@ -1,15 +1,21 @@
 {
-  "versionCode": 81,
-  "versionName": "0.3.42",
-  "publishedAt": "2026-12-22T15:25:32Z",
-  "changelog": "MedNexus 0.3.42\n\n- 缩小 Android 安装包，保留原有离线功能和处理器架构。\n- 更新下载支持分段续传、自动重试和速度显示。\n- 下载时自动测试 GitHub 官方源和免费第三方 GH-Proxy 线路，失败后尝试切换。关闭「自动测速选线」即可仅使用 GitHub。\n- 选线功能在安装本版后生效。请覆盖安装，无需卸载旧版。\n",
-  "size": 93424067,
-  "sha256": "e641de26c652accd2de7686935faab1b55240bfd762977972b3abf2690801458",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-81/MedNexus-0.3.42.apk",
+  "versionCode": 82,
+  "versionName": "0.3.43",
+  "publishedAt": "2026-12-23T04:31:34Z",
+  "changelog": "MedNexus 0.3.43\n\n- 设置与数据新增 AI 题库工坊，可从聊天更多操作带入最后一条消息。\n- 支持分批生成单选题、筛除相同题干、保存草稿和勾选审核后入库。\n- DeepSeek-V3.2 每台设备累计 100 次，每次最多 3 题。也可使用自有 API 配置，费用由服务商收取。\n- 仅发送脱敏材料。生成内容需自行核实，仅供学习。\n",
+  "size": 93469123,
+  "sha256": "abab274e794a104effbc29f1ff3ee81f8b972e6d519155cc84289e173f651cff",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-82/MedNexus-0.3.43.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 82,
+      "versionName": "0.3.43",
+      "publishedAt": "2026-12-23T04:31:34Z",
+      "changelog": "MedNexus 0.3.43\n\n- 设置与数据新增 AI 题库工坊，可从聊天更多操作带入最后一条消息。\n- 支持分批生成单选题、筛除相同题干、保存草稿和勾选审核后入库。\n- DeepSeek-V3.2 每台设备累计 100 次，每次最多 3 题。也可使用自有 API 配置，费用由服务商收取。\n- 仅发送脱敏材料。生成内容需自行核实，仅供学习。\n"
+    },
     {
       "versionCode": 81,
       "versionName": "0.3.42",
@@ -62,12 +68,6 @@
       "versionCode": 73,
       "versionName": "0.3.35",
       "publishedAt": "2026-12-20T23:27:31Z",
-      "changelog": "未提供更新说明"
-    },
-    {
-      "versionCode": 70,
-      "versionName": "0.3.34",
-      "publishedAt": "2026-12-20T15:30:24Z",
       "changelog": "未提供更新说明"
     }
   ]
