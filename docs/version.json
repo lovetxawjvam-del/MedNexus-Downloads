@@ -1,15 +1,21 @@
 {
-  "versionCode": 92,
-  "versionName": "0.3.50",
-  "publishedAt": "2026-12-24T06:04:29Z",
-  "changelog": "MedNexus 0.3.50\n\n- 在学习目录新增“交互课件”，支持离线打开单个 HTML、ZIP 和 .mnlesson 课件包。\n- 支持随包提供的 Three.js 脚本与三维模型，全屏查看、旋转屏幕和重新加载。WebGL 效果取决于设备。\n- 默认静态打开。请仅为可信课件启用脚本。课件包根目录需有 index.html，外部 CDN 资源请打包到本地。\n- QGE 性能与稳定性专项：API 指标采集、流式首字响应/输出速率统计、错误分类、有限指数退避及任务运行诊断字段。\n- 智能整理中心：本地多标签医学分类、24 种考察方向、重复候选审核、任务恢复、检查点续做和元数据变更撤销。\r\n",
-  "size": 94001603,
-  "sha256": "f4906bb0f96973a62bf2b1102e2faaec6adc72aef6292d817258291559be6284",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-92/MedNexus-0.3.50.apk",
+  "versionCode": 93,
+  "versionName": "0.3.51",
+  "publishedAt": "2026-12-24T11:50:54Z",
+  "changelog": "MedNexus 0.3.51\n\n- API 出题任务复用同一 HTTP 客户端，批次并发时减少连接建立开销。\n- API 管理中心支持设置默认文字模型，题目生成和 AI 聊天窗口自动加载默认配置。\n- 支持同时生成 1 至 5 批题目。编辑默认配置会保留选择，删除后清除默认设置。\n",
+  "size": 94009795,
+  "sha256": "edbe41005fad917e1c4882984c8e7af08cb3a168fd4d88f8727efdf4dbd32d30",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-93/MedNexus-0.3.51.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 93,
+      "versionName": "0.3.51",
+      "publishedAt": "2026-12-24T11:50:54Z",
+      "changelog": "MedNexus 0.3.51\n\n- API 出题任务复用同一 HTTP 客户端，批次并发时减少连接建立开销。\n- API 管理中心支持设置默认文字模型，题目生成和 AI 聊天窗口自动加载默认配置。\n- 支持同时生成 1 至 5 批题目。编辑默认配置会保留选择，删除后清除默认设置。\n"
+    },
     {
       "versionCode": 92,
       "versionName": "0.3.50",
@@ -63,12 +69,6 @@
       "versionName": "0.3.42",
       "publishedAt": "2026-12-22T15:25:32Z",
       "changelog": "MedNexus 0.3.42\n\n- 缩小 Android 安装包，保留原有离线功能和处理器架构。\n- 更新下载支持分段续传、自动重试和速度显示。\n- 下载时自动测试 GitHub 官方源和免费第三方 GH-Proxy 线路，失败后尝试切换。关闭「自动测速选线」即可仅使用 GitHub。\n- 选线功能在安装本版后生效。请覆盖安装，无需卸载旧版。\n"
-    },
-    {
-      "versionCode": 80,
-      "versionName": "0.3.41",
-      "publishedAt": "2026-12-22T14:27:58Z",
-      "changelog": "MedNexus 0.3.41\n\n- 在「工具 → 医学计算器」按科目浏览 11 个公式，支持搜索、实时计算和示例。计算结果仅供学习。\n- 在「学习 → 书籍精学」试用消化系统解剖样章。内置题目位于「中国执业医师考试 → 内科学」，可关联原文、示意图和知识点。\n- 题库目录隐藏已停用的考试分类，保留历史学习数据。升级无需卸载应用。\n"
     }
   ]
 }
