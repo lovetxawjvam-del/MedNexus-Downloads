@@ -1,15 +1,21 @@
 {
-  "versionCode": 102,
-  "versionName": "0.3.56",
-  "publishedAt": "2026-12-24T18:06:46Z",
-  "changelog": "MedNexus 0.3.56\n\n- 阅读页可从全文或选段生成练习，支持混合题型和长文分批。确认材料与模型后才发送请求，可能产生费用。\n- 阅读生题会核对原文摘录，入库后可从题目回看依据，从文章打开关联练习。医学结论仍需复核。\n- 阅读生成提供六种学习模式和三章精读，分章生成失败时保留已有草稿。",
+  "versionCode": 104,
+  "versionName": "0.3.57",
+  "publishedAt": "2026-12-24T19:06:40Z",
+  "changelog": "MedNexus 0.3.57\n\n- 阅读流式回答现在实时渲染 Markdown、表格和安全互动模块，不再等待回答结束才显示格式化内容。\n- 优化阅读与题库工作流，提升长文学习效率。\n\nMedNexus 0.3.56\n\n- 阅读页可从全文或选段生成练习，支持混合题型和长文分批。确认材料与模型后才发送请求，可能产生费用。\n- 阅读生题会核对原文摘录，入库后可从题目回看依据，从文章打开关联练习。医学结论仍需复核。\n- 阅读生成提供六种学习模式和三章精读，分章生成失败时保留已有草稿。",
   "size": 94063043,
-  "sha256": "0aed70cdc89e7beb60f2e9720e159b6892dd3be4781aba713b5354a79169b5e9",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-102/MedNexus-0.3.56.apk",
+  "sha256": "b34af6445bacf6ac68213f92744abf93e6f089d47cd483e72a26d2b0529fc0b6",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-104/MedNexus-0.3.57.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 104,
+      "versionName": "0.3.57",
+      "publishedAt": "2026-12-24T19:06:40Z",
+      "changelog": "MedNexus 0.3.57\n\n- 阅读流式回答现在实时渲染 Markdown、表格和安全互动模块，不再等待回答结束才显示格式化内容。\n- 优化阅读与题库工作流，提升长文学习效率。\n\nMedNexus 0.3.56\n\n- 阅读页可从全文或选段生成练习，支持混合题型和长文分批。确认材料与模型后才发送请求，可能产生费用。\n- 阅读生题会核对原文摘录，入库后可从题目回看依据，从文章打开关联练习。医学结论仍需复核。\n- 阅读生成提供六种学习模式和三章精读，分章生成失败时保留已有草稿。"
+    },
     {
       "versionCode": 102,
       "versionName": "0.3.56",
@@ -63,12 +69,6 @@
       "versionName": "0.3.49",
       "publishedAt": "2026-12-24T05:15:37Z",
       "changelog": "MedNexus 0.3.49\n\n- 在学习目录新增“交互课件”，支持离线打开单个 HTML、ZIP 和 .mnlesson 课件包。\n- 支持随包提供的 Three.js 脚本与三维模型，全屏查看、旋转屏幕和重新加载。WebGL 效果取决于设备。\n- 默认静态打开。请仅为可信课件启用脚本。课件包根目录需有 index.html，外部 CDN 资源请打包到本地。"
-    },
-    {
-      "versionCode": 89,
-      "versionName": "0.3.48",
-      "publishedAt": "2026-12-24T00:00:11Z",
-      "changelog": "MedNexus 0.3.48\n\n- 批量出题采用滚动并发，单批完成后即可开始下一批。\n- 保留已完成批次，连续失败后也可手动续做。重复或无效题目可按缺额补齐。\n- 支持自定义题库名称，留空时从主题提取。\n- 默认导入当前题库，可在审核区更换位置。"
     }
   ]
 }
