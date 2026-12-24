@@ -1,15 +1,21 @@
 {
-  "versionCode": 99,
+  "versionCode": 100,
   "versionName": "0.3.54",
-  "publishedAt": "2026-12-24T16:35:53Z",
+  "publishedAt": "2026-12-24T16:59:09Z",
   "changelog": "MedNexus 0.3.54\r\n\r\n- 管理员客户端自动使用 Android Keystore 设备身份，无需输入 GitHub 令牌或验证码。\r\n- 新增独立私有题库上传服务，后台核对授权设备后才允许上传。\r\n- 题库上传仅保存到私有仓库，不会自动同步到普通端，也不会自动公开。\r\n- 增加后台部署文档和设备授权、快照校验测试。\r\n",
   "size": 93972931,
-  "sha256": "b75c556b4d7ee487d528b9afdcfd38f0a11ea32b8579800e9556380893b6b437",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-99/MedNexus-0.3.54.apk",
+  "sha256": "3fc41120d3a263b81573999ebea6991e3bd14c4a1b9a4ad4f7cdec77b8bc030d",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-100/MedNexus-0.3.54.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 100,
+      "versionName": "0.3.54",
+      "publishedAt": "2026-12-24T16:59:09Z",
+      "changelog": "MedNexus 0.3.54\r\n\r\n- 管理员客户端自动使用 Android Keystore 设备身份，无需输入 GitHub 令牌或验证码。\r\n- 新增独立私有题库上传服务，后台核对授权设备后才允许上传。\r\n- 题库上传仅保存到私有仓库，不会自动同步到普通端，也不会自动公开。\r\n- 增加后台部署文档和设备授权、快照校验测试。\r\n"
+    },
     {
       "versionCode": 99,
       "versionName": "0.3.54",
@@ -63,12 +69,6 @@
       "versionName": "0.3.46",
       "publishedAt": "2026-12-23T14:40:46Z",
       "changelog": "MedNexus 0.3.46\n\n- 做题时可关联对话、阅读和笔记，同一份资料可用于多道题。解除关联会保留原资料。\n- 可将助手回复全文或选段保存为阅读，原题解析保持不变。\n- 题库生成支持自定 1 至 1,000 道题，可调并发、查看进度、暂停和继续。生成 12 道只需一次请求。\n- 草稿自动保存，支持题干去重和批量审核。重启应用后可手动继续未完成的任务。\n"
-    },
-    {
-      "versionCode": 84,
-      "versionName": "0.3.45",
-      "publishedAt": "2026-12-23T10:47:29Z",
-      "changelog": "MedNexus 0.3.45\n\n- 一次请求最多生成 12 道题，支持四选一、五选一、判断和多选，可自定义考试场景。\n- 解析增加关键线索、推理过程、干扰项辨析和学习要点。\n- 新增阅读和分类支持交互式生成，草稿可编辑。\n- 简化题目导入和目录选择，管理员本地导入无需登录。\n- 修复免费生成服务的默认连接地址。\n"
     }
   ]
 }
