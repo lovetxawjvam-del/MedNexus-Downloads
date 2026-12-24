@@ -1,15 +1,21 @@
 {
-  "versionCode": 93,
-  "versionName": "0.3.51",
-  "publishedAt": "2026-12-24T11:50:54Z",
-  "changelog": "MedNexus 0.3.51\n\n- API 出题任务复用同一 HTTP 客户端，批次并发时减少连接建立开销。\n- API 管理中心支持设置默认文字模型，题目生成和 AI 聊天窗口自动加载默认配置。\n- 支持同时生成 1 至 5 批题目。编辑默认配置会保留选择，删除后清除默认设置。\n",
+  "versionCode": 94,
+  "versionName": "0.3.52",
+  "publishedAt": "2026-12-24T15:22:41Z",
+  "changelog": "MedNexus 0.3.52\n\n- API 生成阅读、目录、样题和批量题库均可选择文字模型。点击模型设置中的星标设置默认模型，临时切换不会改变默认值。\n- 移除内置 DeepSeek 服务和设备次数限制。请先配置自己的 API，费用和限额由所选服务商决定。\n- 旧版内置服务的未完成题库任务可选择新模型并确认续做，已完成的草稿保留。\n",
   "size": 94009795,
-  "sha256": "edbe41005fad917e1c4882984c8e7af08cb3a168fd4d88f8727efdf4dbd32d30",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-93/MedNexus-0.3.51.apk",
+  "sha256": "5ca66601994555280a639410421fc07861925b06fe872c0a7e765be9f612e1f3",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-94/MedNexus-0.3.52.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 94,
+      "versionName": "0.3.52",
+      "publishedAt": "2026-12-24T15:22:41Z",
+      "changelog": "MedNexus 0.3.52\n\n- API 生成阅读、目录、样题和批量题库均可选择文字模型。点击模型设置中的星标设置默认模型，临时切换不会改变默认值。\n- 移除内置 DeepSeek 服务和设备次数限制。请先配置自己的 API，费用和限额由所选服务商决定。\n- 旧版内置服务的未完成题库任务可选择新模型并确认续做，已完成的草稿保留。\n"
+    },
     {
       "versionCode": 93,
       "versionName": "0.3.51",
@@ -63,12 +69,6 @@
       "versionName": "0.3.43",
       "publishedAt": "2026-12-23T04:31:34Z",
       "changelog": "MedNexus 0.3.43\n\n- 设置与数据新增 AI 题库工坊，可从聊天更多操作带入最后一条消息。\n- 支持分批生成单选题、筛除相同题干、保存草稿和勾选审核后入库。\n- DeepSeek-V3.2 每台设备累计 100 次，每次最多 3 题。也可使用自有 API 配置，费用由服务商收取。\n- 仅发送脱敏材料。生成内容需自行核实，仅供学习。\n"
-    },
-    {
-      "versionCode": 81,
-      "versionName": "0.3.42",
-      "publishedAt": "2026-12-22T15:25:32Z",
-      "changelog": "MedNexus 0.3.42\n\n- 缩小 Android 安装包，保留原有离线功能和处理器架构。\n- 更新下载支持分段续传、自动重试和速度显示。\n- 下载时自动测试 GitHub 官方源和免费第三方 GH-Proxy 线路，失败后尝试切换。关闭「自动测速选线」即可仅使用 GitHub。\n- 选线功能在安装本版后生效。请覆盖安装，无需卸载旧版。\n"
     }
   ]
 }
