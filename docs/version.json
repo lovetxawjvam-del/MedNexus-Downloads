@@ -1,15 +1,21 @@
 {
-  "versionCode": 95,
-  "versionName": "0.3.53",
-  "publishedAt": "2026-12-24T16:00:29Z",
-  "changelog": "MedNexus 0.3.53\r\n\r\n- ����Ա�ͻ����Զ�ʹ�� Android Keystore �豸���ݣ��������� GitHub ���ƻ���֤�롣\r\n- ��������˽�������ϴ����񣬺�̨�˶���Ȩ�豸���������ϴ���\r\n- �����ϴ������浽˽�вֿ⣬�����Զ�ͬ������ͨ�ˣ�Ҳ�����Զ�������\r\n- ���Ӻ�̨�����ĵ����豸��Ȩ������У�����ԡ�\r\n",
-  "size": 93968835,
-  "sha256": "1a3c625ccca5c4c050d602930464c3a3fef79a21683ef9f88ef8553f0d7f8094",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-95/MedNexus-0.3.53.apk",
+  "versionCode": 99,
+  "versionName": "0.3.54",
+  "publishedAt": "2026-12-24T16:35:53Z",
+  "changelog": "MedNexus 0.3.54\r\n\r\n- 管理员客户端自动使用 Android Keystore 设备身份，无需输入 GitHub 令牌或验证码。\r\n- 新增独立私有题库上传服务，后台核对授权设备后才允许上传。\r\n- 题库上传仅保存到私有仓库，不会自动同步到普通端，也不会自动公开。\r\n- 增加后台部署文档和设备授权、快照校验测试。\r\n",
+  "size": 93972931,
+  "sha256": "b75c556b4d7ee487d528b9afdcfd38f0a11ea32b8579800e9556380893b6b437",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-99/MedNexus-0.3.54.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 99,
+      "versionName": "0.3.54",
+      "publishedAt": "2026-12-24T16:35:53Z",
+      "changelog": "MedNexus 0.3.54\r\n\r\n- 管理员客户端自动使用 Android Keystore 设备身份，无需输入 GitHub 令牌或验证码。\r\n- 新增独立私有题库上传服务，后台核对授权设备后才允许上传。\r\n- 题库上传仅保存到私有仓库，不会自动同步到普通端，也不会自动公开。\r\n- 增加后台部署文档和设备授权、快照校验测试。\r\n"
+    },
     {
       "versionCode": 95,
       "versionName": "0.3.53",
@@ -63,12 +69,6 @@
       "versionName": "0.3.45",
       "publishedAt": "2026-12-23T10:47:29Z",
       "changelog": "MedNexus 0.3.45\n\n- 一次请求最多生成 12 道题，支持四选一、五选一、判断和多选，可自定义考试场景。\n- 解析增加关键线索、推理过程、干扰项辨析和学习要点。\n- 新增阅读和分类支持交互式生成，草稿可编辑。\n- 简化题目导入和目录选择，管理员本地导入无需登录。\n- 修复免费生成服务的默认连接地址。\n"
-    },
-    {
-      "versionCode": 83,
-      "versionName": "0.3.44",
-      "publishedAt": "2026-12-23T05:27:31Z",
-      "changelog": "MedNexus 0.3.44\n\n- 首页、学习、AI 助手和题库新增“API 生成题库”入口，功能搜索支持“出题”和“补题”。\n- 可选择考试场景、四选一题干形式、难度和解析方式，也可补充参考样式。\n- 可先生成一道样题，查看答案和解析，调整要求后再批量生成。样题单独消耗一次请求。\n"
     }
   ]
 }
