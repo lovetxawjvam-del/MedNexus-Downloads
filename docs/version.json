@@ -1,15 +1,21 @@
 {
-  "versionCode": 107,
-  "versionName": "0.4.2",
-  "publishedAt": "2026-12-29T04:50:14Z",
-  "changelog": "# 0.4.2 离线刷题与续练\n\n- 在刷题中心使用快刷、背题、今日复习和反复错攻坚，各模式单独保存进度。\n- 新开一轮前可继续原进度或取消。新进度保存成功后才进入题目，保存失败时保留原草稿。\n- 题库更新后，已提交的答案按作答时的题目和解析回看，避免重复计分。",
-  "size": 94353859,
-  "sha256": "3c4620cc785e880ac8a343ed473717d0569c12d5b678d098a0e9caa0e5832b4e",
-  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-107/MedNexus-0.4.2.apk",
+  "versionCode": 109,
+  "versionName": "0.4.3",
+  "publishedAt": "2027-01-01T19:13:50Z",
+  "changelog": "# 0.4.3 题文工坊与四季光景\n\n- 在 AI 页打开「题文工坊」，搜索题目和文章，按关联状态或收藏筛选。长按多选题目，可批量关联同一篇讲义。\n- 从题目考点起草讲义，编辑保存后关联原题。也能从文章生成练习题，回看出处。分章生文中断后，保持页面、模型和要求不变即可从失败章节续写。\n- 改进 API 生题的分批、缺题补试和草稿恢复。使用前请核对模型、费用和待发送材料，生成内容需自行复核。\n- 更新首页、答题选项和快捷入口，新增潮汐、琥珀和极光主题。启动和切换短音可在设置中关闭。",
+  "size": 94644675,
+  "sha256": "50e73283dc71979c4f1a71293e914d4e99b78f907d6d4be6516e34996eb39106",
+  "apkUrl": "https://github.com/lovetxawjvam-del/MedNexus-Downloads/releases/download/mednexus-build-109/MedNexus-0.4.3.apk",
   "channel": "stable",
   "minVersionCode": 1,
   "forceUpdate": false,
   "history": [
+    {
+      "versionCode": 109,
+      "versionName": "0.4.3",
+      "publishedAt": "2027-01-01T19:13:50Z",
+      "changelog": "# 0.4.3 题文工坊与四季光景\n\n- 在 AI 页打开「题文工坊」，搜索题目和文章，按关联状态或收藏筛选。长按多选题目，可批量关联同一篇讲义。\n- 从题目考点起草讲义，编辑保存后关联原题。也能从文章生成练习题，回看出处。分章生文中断后，保持页面、模型和要求不变即可从失败章节续写。\n- 改进 API 生题的分批、缺题补试和草稿恢复。使用前请核对模型、费用和待发送材料，生成内容需自行复核。\n- 更新首页、答题选项和快捷入口，新增潮汐、琥珀和极光主题。启动和切换短音可在设置中关闭。"
+    },
     {
       "versionCode": 107,
       "versionName": "0.4.2",
@@ -63,12 +69,6 @@
       "versionName": "0.3.53",
       "publishedAt": "2026-12-24T16:00:29Z",
       "changelog": "MedNexus 0.3.53\n\n暂无公开更新说明。"
-    },
-    {
-      "versionCode": 94,
-      "versionName": "0.3.52",
-      "publishedAt": "2026-12-24T15:22:41Z",
-      "changelog": "MedNexus 0.3.52\n\n- API 生成阅读、目录、样题和批量题库均可选择文字模型。点击模型设置中的星标设置默认模型，临时切换不会改变默认值。\n- 移除内置 DeepSeek 服务和设备次数限制。请先配置自己的 API，费用和限额由所选服务商决定。\n- 旧版内置服务的未完成题库任务可选择新模型并确认续做，已完成的草稿保留。"
     }
   ]
 }
